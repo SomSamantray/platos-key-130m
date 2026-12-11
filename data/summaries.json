@@ -1,0 +1,128 @@
+[
+  {
+    "doc_id": "cal_01",
+    "split": "calibration",
+    "domain": "energy",
+    "passage": "Grid-scale lithium-iron-phosphate batteries have dropped in cost by over 40 percent in three years, allowing solar farms in sunny regions to store daytime surpluses and dispatch electricity after sunset. Utilities report that pairing four-hour battery banks with solar arrays cuts reliance on gas peaker plants during evening demand spikes.",
+    "reference_summary": "Falling lithium-iron-phosphate battery costs allow solar farms to store daytime energy for evening peaks, reducing utility reliance on gas peaker plants."
+  },
+  {
+    "doc_id": "cal_02",
+    "split": "calibration",
+    "domain": "biology",
+    "passage": "Researchers studying coral reefs in the Red Sea found that several heat-tolerant species survive water temperatures two degrees Celsius warmer than thresholds that bleach reefs elsewhere. Genetic sequencing points to symbiotic algae strains that maintain photosynthesis under thermal stress.",
+    "reference_summary": "Red Sea coral species survive higher temperatures than other reefs largely because of heat-resistant symbiotic algae that keep photosynthesizing under heat stress."
+  },
+  {
+    "doc_id": "cal_03",
+    "split": "calibration",
+    "domain": "computing",
+    "passage": "Modern smartphone chips combine high-efficiency cores for background tasks with larger performance cores for demanding workloads. By scheduling email sync and sensor polling on small cores, operating systems extend battery life without slowing interactive apps.",
+    "reference_summary": "Smartphone processors pair efficient background cores with fast performance cores so operating systems can save battery without hurting app responsiveness."
+  },
+  {
+    "doc_id": "cal_04",
+    "split": "calibration",
+    "domain": "transit",
+    "passage": "Cities that introduced dedicated bus lanes with traffic-signal priority saw average commute times drop by 18 percent within six months. Ridership rose steadily as buses stopped getting trapped in mixed car traffic during rush hour.",
+    "reference_summary": "Dedicated bus lanes and signal priority cut commute times by 18 percent and boosted ridership by keeping buses out of rush-hour car traffic."
+  },
+  {
+    "doc_id": "cal_05",
+    "split": "calibration",
+    "domain": "agriculture",
+    "passage": "Drip irrigation delivers water slowly directly to plant roots through narrow tubes, reducing evaporation losses compared to overhead sprinklers. Farmers in arid valleys using drip systems cut water consumption by up to half while keeping crop yields stable.",
+    "reference_summary": "Drip irrigation supplies water directly to roots, cutting evaporation and reducing farm water use by up to half without lowering yields."
+  },
+  {
+    "doc_id": "cal_06",
+    "split": "calibration",
+    "domain": "space",
+    "passage": "Reusable rocket first stages land vertically on autonomous ocean barges minutes after liftoff and are inspected for rapid turnaround. Reusing boosters has lowered the cost per kilogram to low Earth orbit, making small satellite constellations economically viable.",
+    "reference_summary": "Vertical landing and reuse of rocket boosters have reduced launch costs per kilogram to low Earth orbit, enabling affordable small satellite constellations."
+  },
+  {
+    "doc_id": "eval_01",
+    "split": "held_out",
+    "domain": "medicine",
+    "passage": "A multi-hospital trial showed that checking blood-oxygen levels twice daily at home with an inexpensive pulse oximeter helped high-risk pneumonia patients reach clinics nearly two days earlier when symptoms worsened. Early admission lowered intensive-care stays by 24 percent across the 1,400 participants.",
+    "reference_summary": "Twice-daily home pulse oximeter monitoring alerted high-risk pneumonia patients nearly two days earlier, cutting intensive-care stays by 24 percent."
+  },
+  {
+    "doc_id": "eval_02",
+    "split": "held_out",
+    "domain": "materials",
+    "passage": "Engineers developed a concrete mix that replaces 35 percent of traditional Portland cement with finely ground volcanic ash. In structural tests, the blended concrete reached full target strength after 28 days while lowering carbon emissions per cubic meter by nearly a third.",
+    "reference_summary": "Replacing 35 percent of Portland cement with ground volcanic ash produces full-strength concrete while cutting carbon emissions by nearly a third."
+  },
+  {
+    "doc_id": "eval_03",
+    "split": "held_out",
+    "domain": "software",
+    "passage": "Switching a high-traffic analytics dashboard from nightly batch exports to incremental stream updates cut data staleness from 24 hours to under 90 seconds. The engineering team also shrank peak database CPU load by spreading writes evenly across the day.",
+    "reference_summary": "Moving an analytics dashboard from nightly batches to incremental streaming cut data lag from 24 hours to under 90 seconds and lowered peak database CPU load."
+  },
+  {
+    "doc_id": "eval_04",
+    "split": "held_out",
+    "domain": "climate",
+    "passage": "Urban tree-planting programs in Phoenix and Athens focused on shading narrow pedestrian corridors and bus stops rather than parks alone. Street-level sensors recorded daytime surface temperatures up to six degrees Celsius cooler beneath mature canopies than on adjacent unshaded asphalt.",
+    "reference_summary": "Planting shade trees along pedestrian corridors and bus stops cooled daytime street surfaces by up to six degrees Celsius compared with unshaded asphalt."
+  },
+  {
+    "doc_id": "eval_05",
+    "split": "held_out",
+    "domain": "oceanography",
+    "passage": "Autonomous underwater gliders adjust their buoyancy to glide silently through ocean currents for months on a single battery pack. Oceanographers deploy fleets of gliders to map deep temperature and salinity layers that satellites cannot observe from space.",
+    "reference_summary": "Buoyancy-driven underwater gliders run for months on one battery, mapping deep ocean temperature and salinity layers invisible to satellites."
+  },
+  {
+    "doc_id": "eval_06",
+    "split": "held_out",
+    "domain": "economics",
+    "passage": "Small grocery cooperatives that pooled wholesale produce orders across twelve independent stores negotiated 15 percent lower supplier prices. Members kept their own storefronts and local branding while sharing a single refrigerated delivery truck twice a week.",
+    "reference_summary": "Twelve independent grocers pooled wholesale orders and shared refrigerated deliveries to cut supplier costs by 15 percent while keeping independent branding."
+  },
+  {
+    "doc_id": "eval_07",
+    "split": "held_out",
+    "domain": "aviation",
+    "passage": "Airlines testing AI-assisted contrail routing shifted selected night flights by just 2,000 feet in altitude to steer around humid ice-supersaturated air layers. The minor altitude adjustments added less than 0.3 percent fuel burn while eliminating more than half of warming contrails on trial routes.",
+    "reference_summary": "Small 2,000-foot altitude shifts around humid air layers cut warming aviation contrails by over half while adding under 0.3 percent fuel use."
+  },
+  {
+    "doc_id": "eval_08",
+    "split": "held_out",
+    "domain": "neuroscience",
+    "passage": "Sleep studies tracking volunteers learning piano sequences found that participants who took a 45-minute afternoon nap improved speed and accuracy by 17 percent compared with awake controls. Brain recordings showed rapid replay of motor-cortex firing patterns during non-REM sleep.",
+    "reference_summary": "A 45-minute afternoon nap boosted piano-learning speed and accuracy by 17 percent as non-REM sleep replayed motor-cortex activity."
+  },
+  {
+    "doc_id": "eval_09",
+    "split": "held_out",
+    "domain": "security",
+    "passage": "Hardware passkeys bind user authentication to cryptographic keys stored inside a device's secure element and verify the website domain automatically. Organizations that replaced SMS codes with passkeys eliminated over 95 percent of phishing-driven account takeovers within a year.",
+    "reference_summary": "Domain-bound hardware passkeys cut phishing-driven account takeovers by over 95 percent after replacing SMS verification codes."
+  },
+  {
+    "doc_id": "eval_10",
+    "split": "held_out",
+    "domain": "robotics",
+    "passage": "Warehouse picking robots equipped with tactile fingertip sensors adjust grip force automatically when lifting fragile glass jars or soft produce. Adding touch feedback halved product damage rates compared with vision-only robotic arms.",
+    "reference_summary": "Tactile fingertip sensors let warehouse robots adapt grip force for fragile items, cutting product damage in half compared with vision-only arms."
+  },
+  {
+    "doc_id": "eval_11",
+    "split": "held_out",
+    "domain": "water",
+    "passage": "Acoustic leak sensors attached to municipal water mains listen overnight for the faint hiss of pressurized pipe cracks. Utility crews in Lisbon repaired hidden underground leaks weeks before surface flooding appeared, saving an estimated 11 million liters of treated water per month.",
+    "reference_summary": "Overnight acoustic sensors on Lisbon water mains detected hidden pipe leaks early, saving roughly 11 million liters of treated water each month."
+  },
+  {
+    "doc_id": "eval_12",
+    "split": "held_out",
+    "domain": "education",
+    "passage": "High school physics classes that replaced passive lecture slides with short peer-discussion quizzes after every ten minutes of instruction saw conceptual exam scores climb by 14 percentage points. Students reported that explaining answers aloud exposed misconceptions immediately.",
+    "reference_summary": "Breaking physics lectures every ten minutes for short peer-discussion quizzes raised conceptual exam scores by 14 percentage points by surfacing misconceptions early."
+  }
+]

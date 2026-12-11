@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "platos-key-130m"
+version = "0.1.0"
+description = "Zero-backprop <=130M LLM assembled with Plato's Key Orthogonal Procrustes alignment, embedded 256D donor key-bank, live OFF/ON toggle demo, and reproducible ablations."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.4.0",
+    "transformers>=4.56.0,<5.0.0",
+    "safetensors>=0.4.5",
+    "huggingface-hub>=0.26.0",
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "accelerate>=1.0.0",
+    "sentencepiece>=0.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "ruff>=0.7.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/platos_key"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

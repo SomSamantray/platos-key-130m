@@ -1,0 +1,3688 @@
+[
+  {
+    "fact_id": "capital_0000",
+    "subject": "France",
+    "relation": "capital",
+    "answer": "Paris",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0001",
+    "subject": "Germany",
+    "relation": "capital",
+    "answer": "Berlin",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0002",
+    "subject": "Italy",
+    "relation": "capital",
+    "answer": "Rome",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0003",
+    "subject": "Spain",
+    "relation": "capital",
+    "answer": "Madrid",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0004",
+    "subject": "Portugal",
+    "relation": "capital",
+    "answer": "Lisbon",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0005",
+    "subject": "United Kingdom",
+    "relation": "capital",
+    "answer": "London",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0006",
+    "subject": "Ireland",
+    "relation": "capital",
+    "answer": "Dublin",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0007",
+    "subject": "Netherlands",
+    "relation": "capital",
+    "answer": "Amsterdam",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0008",
+    "subject": "Belgium",
+    "relation": "capital",
+    "answer": "Brussels",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0009",
+    "subject": "Switzerland",
+    "relation": "capital",
+    "answer": "Bern",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0010",
+    "subject": "Austria",
+    "relation": "capital",
+    "answer": "Vienna",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0011",
+    "subject": "Poland",
+    "relation": "capital",
+    "answer": "Warsaw",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0012",
+    "subject": "Czech Republic",
+    "relation": "capital",
+    "answer": "Prague",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0013",
+    "subject": "Hungary",
+    "relation": "capital",
+    "answer": "Budapest",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0014",
+    "subject": "Romania",
+    "relation": "capital",
+    "answer": "Bucharest",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0015",
+    "subject": "Bulgaria",
+    "relation": "capital",
+    "answer": "Sofia",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0016",
+    "subject": "Greece",
+    "relation": "capital",
+    "answer": "Athens",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0017",
+    "subject": "Sweden",
+    "relation": "capital",
+    "answer": "Stockholm",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0018",
+    "subject": "Norway",
+    "relation": "capital",
+    "answer": "Oslo",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0019",
+    "subject": "Denmark",
+    "relation": "capital",
+    "answer": "Copenhagen",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0020",
+    "subject": "Finland",
+    "relation": "capital",
+    "answer": "Helsinki",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0021",
+    "subject": "Iceland",
+    "relation": "capital",
+    "answer": "Reykjavik",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0022",
+    "subject": "Ukraine",
+    "relation": "capital",
+    "answer": "Kyiv",
+    "aliases": [
+      "Kiev"
+    ]
+  },
+  {
+    "fact_id": "capital_0023",
+    "subject": "Russia",
+    "relation": "capital",
+    "answer": "Moscow",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0024",
+    "subject": "Turkey",
+    "relation": "capital",
+    "answer": "Ankara",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0025",
+    "subject": "Japan",
+    "relation": "capital",
+    "answer": "Tokyo",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0026",
+    "subject": "South Korea",
+    "relation": "capital",
+    "answer": "Seoul",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0027",
+    "subject": "China",
+    "relation": "capital",
+    "answer": "Beijing",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0028",
+    "subject": "India",
+    "relation": "capital",
+    "answer": "New Delhi",
+    "aliases": [
+      "Delhi"
+    ]
+  },
+  {
+    "fact_id": "capital_0029",
+    "subject": "Pakistan",
+    "relation": "capital",
+    "answer": "Islamabad",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0030",
+    "subject": "Bangladesh",
+    "relation": "capital",
+    "answer": "Dhaka",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0031",
+    "subject": "Thailand",
+    "relation": "capital",
+    "answer": "Bangkok",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0032",
+    "subject": "Vietnam",
+    "relation": "capital",
+    "answer": "Hanoi",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0033",
+    "subject": "Indonesia",
+    "relation": "capital",
+    "answer": "Jakarta",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0034",
+    "subject": "Philippines",
+    "relation": "capital",
+    "answer": "Manila",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0035",
+    "subject": "Malaysia",
+    "relation": "capital",
+    "answer": "Kuala Lumpur",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0036",
+    "subject": "Singapore",
+    "relation": "capital",
+    "answer": "Singapore",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0037",
+    "subject": "Australia",
+    "relation": "capital",
+    "answer": "Canberra",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0038",
+    "subject": "New Zealand",
+    "relation": "capital",
+    "answer": "Wellington",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0039",
+    "subject": "Canada",
+    "relation": "capital",
+    "answer": "Ottawa",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0040",
+    "subject": "United States",
+    "relation": "capital",
+    "answer": "Washington",
+    "aliases": [
+      "Washington, D.C."
+    ]
+  },
+  {
+    "fact_id": "capital_0041",
+    "subject": "Mexico",
+    "relation": "capital",
+    "answer": "Mexico City",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0042",
+    "subject": "Brazil",
+    "relation": "capital",
+    "answer": "Brasilia",
+    "aliases": [
+      "Bras\u00edlia"
+    ]
+  },
+  {
+    "fact_id": "capital_0043",
+    "subject": "Argentina",
+    "relation": "capital",
+    "answer": "Buenos Aires",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0044",
+    "subject": "Chile",
+    "relation": "capital",
+    "answer": "Santiago",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0045",
+    "subject": "Peru",
+    "relation": "capital",
+    "answer": "Lima",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0046",
+    "subject": "Colombia",
+    "relation": "capital",
+    "answer": "Bogota",
+    "aliases": [
+      "Bogot\u00e1"
+    ]
+  },
+  {
+    "fact_id": "capital_0047",
+    "subject": "Venezuela",
+    "relation": "capital",
+    "answer": "Caracas",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0048",
+    "subject": "Ecuador",
+    "relation": "capital",
+    "answer": "Quito",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0049",
+    "subject": "Cuba",
+    "relation": "capital",
+    "answer": "Havana",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0050",
+    "subject": "Egypt",
+    "relation": "capital",
+    "answer": "Cairo",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0051",
+    "subject": "Morocco",
+    "relation": "capital",
+    "answer": "Rabat",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0052",
+    "subject": "Algeria",
+    "relation": "capital",
+    "answer": "Algiers",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0053",
+    "subject": "Tunisia",
+    "relation": "capital",
+    "answer": "Tunis",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0054",
+    "subject": "Kenya",
+    "relation": "capital",
+    "answer": "Nairobi",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0055",
+    "subject": "Ethiopia",
+    "relation": "capital",
+    "answer": "Addis Ababa",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0056",
+    "subject": "Nigeria",
+    "relation": "capital",
+    "answer": "Abuja",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0057",
+    "subject": "Ghana",
+    "relation": "capital",
+    "answer": "Accra",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0058",
+    "subject": "South Africa",
+    "relation": "capital",
+    "answer": "Pretoria",
+    "aliases": [
+      "Cape Town"
+    ]
+  },
+  {
+    "fact_id": "capital_0059",
+    "subject": "Saudi Arabia",
+    "relation": "capital",
+    "answer": "Riyadh",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0060",
+    "subject": "Iran",
+    "relation": "capital",
+    "answer": "Tehran",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0061",
+    "subject": "Iraq",
+    "relation": "capital",
+    "answer": "Baghdad",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0062",
+    "subject": "Israel",
+    "relation": "capital",
+    "answer": "Jerusalem",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0063",
+    "subject": "Jordan",
+    "relation": "capital",
+    "answer": "Amman",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0064",
+    "subject": "Lebanon",
+    "relation": "capital",
+    "answer": "Beirut",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0065",
+    "subject": "Croatia",
+    "relation": "capital",
+    "answer": "Zagreb",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0066",
+    "subject": "Serbia",
+    "relation": "capital",
+    "answer": "Belgrade",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0067",
+    "subject": "Slovakia",
+    "relation": "capital",
+    "answer": "Bratislava",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0068",
+    "subject": "Slovenia",
+    "relation": "capital",
+    "answer": "Ljubljana",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0069",
+    "subject": "Estonia",
+    "relation": "capital",
+    "answer": "Tallinn",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0070",
+    "subject": "Latvia",
+    "relation": "capital",
+    "answer": "Riga",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0071",
+    "subject": "Lithuania",
+    "relation": "capital",
+    "answer": "Vilnius",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0072",
+    "subject": "Nepal",
+    "relation": "capital",
+    "answer": "Kathmandu",
+    "aliases": []
+  },
+  {
+    "fact_id": "capital_0073",
+    "subject": "Sri Lanka",
+    "relation": "capital",
+    "answer": "Colombo",
+    "aliases": [
+      "Sri Jayawardenepura Kotte"
+    ]
+  },
+  {
+    "fact_id": "capital_0074",
+    "subject": "Mongolia",
+    "relation": "capital",
+    "answer": "Ulaanbaatar",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0075",
+    "subject": "Bolivia",
+    "relation": "continent",
+    "answer": "South America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0076",
+    "subject": "Paraguay",
+    "relation": "continent",
+    "answer": "South America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0077",
+    "subject": "Uruguay",
+    "relation": "continent",
+    "answer": "South America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0078",
+    "subject": "Suriname",
+    "relation": "continent",
+    "answer": "South America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0079",
+    "subject": "Guyana",
+    "relation": "continent",
+    "answer": "South America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0080",
+    "subject": "Panama",
+    "relation": "continent",
+    "answer": "North America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0081",
+    "subject": "Costa Rica",
+    "relation": "continent",
+    "answer": "North America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0082",
+    "subject": "Guatemala",
+    "relation": "continent",
+    "answer": "North America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0083",
+    "subject": "Honduras",
+    "relation": "continent",
+    "answer": "North America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0084",
+    "subject": "Jamaica",
+    "relation": "continent",
+    "answer": "North America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0085",
+    "subject": "Haiti",
+    "relation": "continent",
+    "answer": "North America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0086",
+    "subject": "Bahamas",
+    "relation": "continent",
+    "answer": "North America",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0087",
+    "subject": "Luxembourg",
+    "relation": "continent",
+    "answer": "Europe",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0088",
+    "subject": "Malta",
+    "relation": "continent",
+    "answer": "Europe",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0089",
+    "subject": "Albania",
+    "relation": "continent",
+    "answer": "Europe",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0090",
+    "subject": "North Macedonia",
+    "relation": "continent",
+    "answer": "Europe",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0091",
+    "subject": "Montenegro",
+    "relation": "continent",
+    "answer": "Europe",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0092",
+    "subject": "Moldova",
+    "relation": "continent",
+    "answer": "Europe",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0093",
+    "subject": "Belarus",
+    "relation": "continent",
+    "answer": "Europe",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0094",
+    "subject": "Andorra",
+    "relation": "continent",
+    "answer": "Europe",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0095",
+    "subject": "Monaco",
+    "relation": "continent",
+    "answer": "Europe",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0096",
+    "subject": "Senegal",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0097",
+    "subject": "Tanzania",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0098",
+    "subject": "Uganda",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0099",
+    "subject": "Zambia",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0100",
+    "subject": "Zimbabwe",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0101",
+    "subject": "Namibia",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0102",
+    "subject": "Botswana",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0103",
+    "subject": "Mozambique",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0104",
+    "subject": "Angola",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0105",
+    "subject": "Cameroon",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0106",
+    "subject": "Madagascar",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0107",
+    "subject": "Sudan",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0108",
+    "subject": "Rwanda",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0109",
+    "subject": "Mali",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0110",
+    "subject": "Chad",
+    "relation": "continent",
+    "answer": "Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0111",
+    "subject": "Kazakhstan",
+    "relation": "continent",
+    "answer": "Asia",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0112",
+    "subject": "Uzbekistan",
+    "relation": "continent",
+    "answer": "Asia",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0113",
+    "subject": "Myanmar",
+    "relation": "continent",
+    "answer": "Asia",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0114",
+    "subject": "Cambodia",
+    "relation": "continent",
+    "answer": "Asia",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0115",
+    "subject": "Laos",
+    "relation": "continent",
+    "answer": "Asia",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0116",
+    "subject": "Oman",
+    "relation": "continent",
+    "answer": "Asia",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0117",
+    "subject": "Qatar",
+    "relation": "continent",
+    "answer": "Asia",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0118",
+    "subject": "Kuwait",
+    "relation": "continent",
+    "answer": "Asia",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0119",
+    "subject": "Yemen",
+    "relation": "continent",
+    "answer": "Asia",
+    "aliases": []
+  },
+  {
+    "fact_id": "continent_0120",
+    "subject": "Fiji",
+    "relation": "continent",
+    "answer": "Oceania",
+    "aliases": [
+      "Australia"
+    ]
+  },
+  {
+    "fact_id": "continent_0121",
+    "subject": "Samoa",
+    "relation": "continent",
+    "answer": "Oceania",
+    "aliases": [
+      "Australia"
+    ]
+  },
+  {
+    "fact_id": "continent_0122",
+    "subject": "Papua New Guinea",
+    "relation": "continent",
+    "answer": "Oceania",
+    "aliases": [
+      "Australia"
+    ]
+  },
+  {
+    "fact_id": "element_symbol_0123",
+    "subject": "Hydrogen",
+    "relation": "element_symbol",
+    "answer": "H",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0124",
+    "subject": "Helium",
+    "relation": "element_symbol",
+    "answer": "He",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0125",
+    "subject": "Lithium",
+    "relation": "element_symbol",
+    "answer": "Li",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0126",
+    "subject": "Beryllium",
+    "relation": "element_symbol",
+    "answer": "Be",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0127",
+    "subject": "Boron",
+    "relation": "element_symbol",
+    "answer": "B",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0128",
+    "subject": "Carbon",
+    "relation": "element_symbol",
+    "answer": "C",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0129",
+    "subject": "Nitrogen",
+    "relation": "element_symbol",
+    "answer": "N",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0130",
+    "subject": "Oxygen",
+    "relation": "element_symbol",
+    "answer": "O",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0131",
+    "subject": "Fluorine",
+    "relation": "element_symbol",
+    "answer": "F",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0132",
+    "subject": "Neon",
+    "relation": "element_symbol",
+    "answer": "Ne",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0133",
+    "subject": "Sodium",
+    "relation": "element_symbol",
+    "answer": "Na",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0134",
+    "subject": "Magnesium",
+    "relation": "element_symbol",
+    "answer": "Mg",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0135",
+    "subject": "Aluminum",
+    "relation": "element_symbol",
+    "answer": "Al",
+    "aliases": [
+      "Aluminium"
+    ]
+  },
+  {
+    "fact_id": "element_symbol_0136",
+    "subject": "Silicon",
+    "relation": "element_symbol",
+    "answer": "Si",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0137",
+    "subject": "Phosphorus",
+    "relation": "element_symbol",
+    "answer": "P",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0138",
+    "subject": "Sulfur",
+    "relation": "element_symbol",
+    "answer": "S",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0139",
+    "subject": "Chlorine",
+    "relation": "element_symbol",
+    "answer": "Cl",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0140",
+    "subject": "Argon",
+    "relation": "element_symbol",
+    "answer": "Ar",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0141",
+    "subject": "Potassium",
+    "relation": "element_symbol",
+    "answer": "K",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0142",
+    "subject": "Calcium",
+    "relation": "element_symbol",
+    "answer": "Ca",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0143",
+    "subject": "Titanium",
+    "relation": "element_symbol",
+    "answer": "Ti",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0144",
+    "subject": "Chromium",
+    "relation": "element_symbol",
+    "answer": "Cr",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0145",
+    "subject": "Manganese",
+    "relation": "element_symbol",
+    "answer": "Mn",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0146",
+    "subject": "Iron",
+    "relation": "element_symbol",
+    "answer": "Fe",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0147",
+    "subject": "Cobalt",
+    "relation": "element_symbol",
+    "answer": "Co",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0148",
+    "subject": "Nickel",
+    "relation": "element_symbol",
+    "answer": "Ni",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0149",
+    "subject": "Copper",
+    "relation": "element_symbol",
+    "answer": "Cu",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0150",
+    "subject": "Zinc",
+    "relation": "element_symbol",
+    "answer": "Zn",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0151",
+    "subject": "Arsenic",
+    "relation": "element_symbol",
+    "answer": "As",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0152",
+    "subject": "Bromine",
+    "relation": "element_symbol",
+    "answer": "Br",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0153",
+    "subject": "Krypton",
+    "relation": "element_symbol",
+    "answer": "Kr",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0154",
+    "subject": "Silver",
+    "relation": "element_symbol",
+    "answer": "Ag",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0155",
+    "subject": "Cadmium",
+    "relation": "element_symbol",
+    "answer": "Cd",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0156",
+    "subject": "Tin",
+    "relation": "element_symbol",
+    "answer": "Sn",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0157",
+    "subject": "Antimony",
+    "relation": "element_symbol",
+    "answer": "Sb",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0158",
+    "subject": "Iodine",
+    "relation": "element_symbol",
+    "answer": "I",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0159",
+    "subject": "Xenon",
+    "relation": "element_symbol",
+    "answer": "Xe",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0160",
+    "subject": "Cesium",
+    "relation": "element_symbol",
+    "answer": "Cs",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0161",
+    "subject": "Barium",
+    "relation": "element_symbol",
+    "answer": "Ba",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0162",
+    "subject": "Tungsten",
+    "relation": "element_symbol",
+    "answer": "W",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0163",
+    "subject": "Platinum",
+    "relation": "element_symbol",
+    "answer": "Pt",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0164",
+    "subject": "Gold",
+    "relation": "element_symbol",
+    "answer": "Au",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0165",
+    "subject": "Mercury",
+    "relation": "element_symbol",
+    "answer": "Hg",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0166",
+    "subject": "Lead",
+    "relation": "element_symbol",
+    "answer": "Pb",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0167",
+    "subject": "Bismuth",
+    "relation": "element_symbol",
+    "answer": "Bi",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0168",
+    "subject": "Radon",
+    "relation": "element_symbol",
+    "answer": "Rn",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0169",
+    "subject": "Radium",
+    "relation": "element_symbol",
+    "answer": "Ra",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0170",
+    "subject": "Uranium",
+    "relation": "element_symbol",
+    "answer": "U",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0171",
+    "subject": "Plutonium",
+    "relation": "element_symbol",
+    "answer": "Pu",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0172",
+    "subject": "Gallium",
+    "relation": "element_symbol",
+    "answer": "Ga",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0173",
+    "subject": "Germanium",
+    "relation": "element_symbol",
+    "answer": "Ge",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0174",
+    "subject": "Selenium",
+    "relation": "element_symbol",
+    "answer": "Se",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0175",
+    "subject": "Strontium",
+    "relation": "element_symbol",
+    "answer": "Sr",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0176",
+    "subject": "Zirconium",
+    "relation": "element_symbol",
+    "answer": "Zr",
+    "aliases": []
+  },
+  {
+    "fact_id": "element_symbol_0177",
+    "subject": "Molybdenum",
+    "relation": "element_symbol",
+    "answer": "Mo",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0178",
+    "subject": "Pride and Prejudice",
+    "relation": "author",
+    "answer": "Jane Austen",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0179",
+    "subject": "1984",
+    "relation": "author",
+    "answer": "George Orwell",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0180",
+    "subject": "Animal Farm",
+    "relation": "author",
+    "answer": "George Orwell",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0181",
+    "subject": "The Great Gatsby",
+    "relation": "author",
+    "answer": "F. Scott Fitzgerald",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0182",
+    "subject": "Moby-Dick",
+    "relation": "author",
+    "answer": "Herman Melville",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0183",
+    "subject": "To Kill a Mockingbird",
+    "relation": "author",
+    "answer": "Harper Lee",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0184",
+    "subject": "The Catcher in the Rye",
+    "relation": "author",
+    "answer": "J. D. Salinger",
+    "aliases": [
+      "J.D. Salinger",
+      "Salinger"
+    ]
+  },
+  {
+    "fact_id": "author_0185",
+    "subject": "Brave New World",
+    "relation": "author",
+    "answer": "Aldous Huxley",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0186",
+    "subject": "Fahrenheit 451",
+    "relation": "author",
+    "answer": "Ray Bradbury",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0187",
+    "subject": "Frankenstein",
+    "relation": "author",
+    "answer": "Mary Shelley",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0188",
+    "subject": "Dracula",
+    "relation": "author",
+    "answer": "Bram Stoker",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0189",
+    "subject": "Jane Eyre",
+    "relation": "author",
+    "answer": "Charlotte Bronte",
+    "aliases": [
+      "Charlotte Bront\u00eb"
+    ]
+  },
+  {
+    "fact_id": "author_0190",
+    "subject": "Wuthering Heights",
+    "relation": "author",
+    "answer": "Emily Bronte",
+    "aliases": [
+      "Emily Bront\u00eb"
+    ]
+  },
+  {
+    "fact_id": "author_0191",
+    "subject": "Great Expectations",
+    "relation": "author",
+    "answer": "Charles Dickens",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0192",
+    "subject": "Oliver Twist",
+    "relation": "author",
+    "answer": "Charles Dickens",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0193",
+    "subject": "A Tale of Two Cities",
+    "relation": "author",
+    "answer": "Charles Dickens",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0194",
+    "subject": "Crime and Punishment",
+    "relation": "author",
+    "answer": "Fyodor Dostoevsky",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0195",
+    "subject": "The Brothers Karamazov",
+    "relation": "author",
+    "answer": "Fyodor Dostoevsky",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0196",
+    "subject": "War and Peace",
+    "relation": "author",
+    "answer": "Leo Tolstoy",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0197",
+    "subject": "Anna Karenina",
+    "relation": "author",
+    "answer": "Leo Tolstoy",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0198",
+    "subject": "The Odyssey",
+    "relation": "author",
+    "answer": "Homer",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0199",
+    "subject": "The Iliad",
+    "relation": "author",
+    "answer": "Homer",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0200",
+    "subject": "Hamlet",
+    "relation": "author",
+    "answer": "William Shakespeare",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0201",
+    "subject": "Macbeth",
+    "relation": "author",
+    "answer": "William Shakespeare",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0202",
+    "subject": "Romeo and Juliet",
+    "relation": "author",
+    "answer": "William Shakespeare",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0203",
+    "subject": "Othello",
+    "relation": "author",
+    "answer": "William Shakespeare",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0204",
+    "subject": "Don Quixote",
+    "relation": "author",
+    "answer": "Miguel de Cervantes",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0205",
+    "subject": "The Divine Comedy",
+    "relation": "author",
+    "answer": "Dante Alighieri",
+    "aliases": [
+      "Dante"
+    ]
+  },
+  {
+    "fact_id": "author_0206",
+    "subject": "Les Miserables",
+    "relation": "author",
+    "answer": "Victor Hugo",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0207",
+    "subject": "The Count of Monte Cristo",
+    "relation": "author",
+    "answer": "Alexandre Dumas",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0208",
+    "subject": "The Three Musketeers",
+    "relation": "author",
+    "answer": "Alexandre Dumas",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0209",
+    "subject": "The Hobbit",
+    "relation": "author",
+    "answer": "J. R. R. Tolkien",
+    "aliases": [
+      "Tolkien",
+      "J.R.R. Tolkien"
+    ]
+  },
+  {
+    "fact_id": "author_0210",
+    "subject": "The Lord of the Rings",
+    "relation": "author",
+    "answer": "J. R. R. Tolkien",
+    "aliases": [
+      "Tolkien",
+      "J.R.R. Tolkien"
+    ]
+  },
+  {
+    "fact_id": "author_0211",
+    "subject": "Dune",
+    "relation": "author",
+    "answer": "Frank Herbert",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0212",
+    "subject": "Foundation",
+    "relation": "author",
+    "answer": "Isaac Asimov",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0213",
+    "subject": "The Metamorphosis",
+    "relation": "author",
+    "answer": "Franz Kafka",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0214",
+    "subject": "The Trial",
+    "relation": "author",
+    "answer": "Franz Kafka",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0215",
+    "subject": "The Stranger",
+    "relation": "author",
+    "answer": "Albert Camus",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0216",
+    "subject": "Ulysses",
+    "relation": "author",
+    "answer": "James Joyce",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0217",
+    "subject": "One Hundred Years of Solitude",
+    "relation": "author",
+    "answer": "Gabriel Garcia Marquez",
+    "aliases": [
+      "Gabriel Garc\u00eda M\u00e1rquez"
+    ]
+  },
+  {
+    "fact_id": "author_0218",
+    "subject": "The Little Prince",
+    "relation": "author",
+    "answer": "Antoine de Saint-Exupery",
+    "aliases": [
+      "Saint-Exup\u00e9ry"
+    ]
+  },
+  {
+    "fact_id": "author_0219",
+    "subject": "Alice's Adventures in Wonderland",
+    "relation": "author",
+    "answer": "Lewis Carroll",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0220",
+    "subject": "The Adventures of Huckleberry Finn",
+    "relation": "author",
+    "answer": "Mark Twain",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0221",
+    "subject": "The Adventures of Tom Sawyer",
+    "relation": "author",
+    "answer": "Mark Twain",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0222",
+    "subject": "The Old Man and the Sea",
+    "relation": "author",
+    "answer": "Ernest Hemingway",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0223",
+    "subject": "The Grapes of Wrath",
+    "relation": "author",
+    "answer": "John Steinbeck",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0224",
+    "subject": "Of Mice and Men",
+    "relation": "author",
+    "answer": "John Steinbeck",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0225",
+    "subject": "Slaughterhouse-Five",
+    "relation": "author",
+    "answer": "Kurt Vonnegut",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0226",
+    "subject": "Catch-22",
+    "relation": "author",
+    "answer": "Joseph Heller",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0227",
+    "subject": "The Picture of Dorian Gray",
+    "relation": "author",
+    "answer": "Oscar Wilde",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0228",
+    "subject": "Treasure Island",
+    "relation": "author",
+    "answer": "Robert Louis Stevenson",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0229",
+    "subject": "Twenty Thousand Leagues Under the Seas",
+    "relation": "author",
+    "answer": "Jules Verne",
+    "aliases": []
+  },
+  {
+    "fact_id": "author_0230",
+    "subject": "The War of the Worlds",
+    "relation": "author",
+    "answer": "H. G. Wells",
+    "aliases": [
+      "H.G. Wells"
+    ]
+  },
+  {
+    "fact_id": "author_0231",
+    "subject": "The Time Machine",
+    "relation": "author",
+    "answer": "H. G. Wells",
+    "aliases": [
+      "H.G. Wells"
+    ]
+  },
+  {
+    "fact_id": "author_0232",
+    "subject": "The Handmaid's Tale",
+    "relation": "author",
+    "answer": "Margaret Atwood",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0233",
+    "subject": "Interstellar",
+    "relation": "director",
+    "answer": "Christopher Nolan",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0234",
+    "subject": "Inception",
+    "relation": "director",
+    "answer": "Christopher Nolan",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0235",
+    "subject": "The Dark Knight",
+    "relation": "director",
+    "answer": "Christopher Nolan",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0236",
+    "subject": "Oppenheimer",
+    "relation": "director",
+    "answer": "Christopher Nolan",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0237",
+    "subject": "Memento",
+    "relation": "director",
+    "answer": "Christopher Nolan",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0238",
+    "subject": "Titanic",
+    "relation": "director",
+    "answer": "James Cameron",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0239",
+    "subject": "Avatar",
+    "relation": "director",
+    "answer": "James Cameron",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0240",
+    "subject": "Terminator 2",
+    "relation": "director",
+    "answer": "James Cameron",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0241",
+    "subject": "Jurassic Park",
+    "relation": "director",
+    "answer": "Steven Spielberg",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0242",
+    "subject": "Schindler's List",
+    "relation": "director",
+    "answer": "Steven Spielberg",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0243",
+    "subject": "Jaws",
+    "relation": "director",
+    "answer": "Steven Spielberg",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0244",
+    "subject": "Saving Private Ryan",
+    "relation": "director",
+    "answer": "Steven Spielberg",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0245",
+    "subject": "E.T. the Extra-Terrestrial",
+    "relation": "director",
+    "answer": "Steven Spielberg",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0246",
+    "subject": "Pulp Fiction",
+    "relation": "director",
+    "answer": "Quentin Tarantino",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0247",
+    "subject": "Kill Bill",
+    "relation": "director",
+    "answer": "Quentin Tarantino",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0248",
+    "subject": "Inglourious Basterds",
+    "relation": "director",
+    "answer": "Quentin Tarantino",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0249",
+    "subject": "Django Unchained",
+    "relation": "director",
+    "answer": "Quentin Tarantino",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0250",
+    "subject": "The Godfather",
+    "relation": "director",
+    "answer": "Francis Ford Coppola",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0251",
+    "subject": "Apocalypse Now",
+    "relation": "director",
+    "answer": "Francis Ford Coppola",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0252",
+    "subject": "Goodfellas",
+    "relation": "director",
+    "answer": "Martin Scorsese",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0253",
+    "subject": "Taxi Driver",
+    "relation": "director",
+    "answer": "Martin Scorsese",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0254",
+    "subject": "The Wolf of Wall Street",
+    "relation": "director",
+    "answer": "Martin Scorsese",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0255",
+    "subject": "The Departed",
+    "relation": "director",
+    "answer": "Martin Scorsese",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0256",
+    "subject": "The Shining",
+    "relation": "director",
+    "answer": "Stanley Kubrick",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0257",
+    "subject": "2001: A Space Odyssey",
+    "relation": "director",
+    "answer": "Stanley Kubrick",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0258",
+    "subject": "A Clockwork Orange",
+    "relation": "director",
+    "answer": "Stanley Kubrick",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0259",
+    "subject": "Blade Runner",
+    "relation": "director",
+    "answer": "Ridley Scott",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0260",
+    "subject": "Gladiator",
+    "relation": "director",
+    "answer": "Ridley Scott",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0261",
+    "subject": "Alien",
+    "relation": "director",
+    "answer": "Ridley Scott",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0262",
+    "subject": "The Martian",
+    "relation": "director",
+    "answer": "Ridley Scott",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0263",
+    "subject": "Arrival",
+    "relation": "director",
+    "answer": "Denis Villeneuve",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0264",
+    "subject": "Blade Runner 2049",
+    "relation": "director",
+    "answer": "Denis Villeneuve",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0265",
+    "subject": "Sicario",
+    "relation": "director",
+    "answer": "Denis Villeneuve",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0266",
+    "subject": "Parasite",
+    "relation": "director",
+    "answer": "Bong Joon-ho",
+    "aliases": [
+      "Bong Joon Ho"
+    ]
+  },
+  {
+    "fact_id": "director_0267",
+    "subject": "Spirited Away",
+    "relation": "director",
+    "answer": "Hayao Miyazaki",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0268",
+    "subject": "My Neighbor Totoro",
+    "relation": "director",
+    "answer": "Hayao Miyazaki",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0269",
+    "subject": "Princess Mononoke",
+    "relation": "director",
+    "answer": "Hayao Miyazaki",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0270",
+    "subject": "Psycho",
+    "relation": "director",
+    "answer": "Alfred Hitchcock",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0271",
+    "subject": "Vertigo",
+    "relation": "director",
+    "answer": "Alfred Hitchcock",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0272",
+    "subject": "Rear Window",
+    "relation": "director",
+    "answer": "Alfred Hitchcock",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0273",
+    "subject": "Citizen Kane",
+    "relation": "director",
+    "answer": "Orson Welles",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0274",
+    "subject": "The Grand Budapest Hotel",
+    "relation": "director",
+    "answer": "Wes Anderson",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0275",
+    "subject": "Get Out",
+    "relation": "director",
+    "answer": "Jordan Peele",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0276",
+    "subject": "Fight Club",
+    "relation": "director",
+    "answer": "David Fincher",
+    "aliases": []
+  },
+  {
+    "fact_id": "director_0277",
+    "subject": "The Social Network",
+    "relation": "director",
+    "answer": "David Fincher",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0278",
+    "subject": "Eiffel Tower",
+    "relation": "landmark_country",
+    "answer": "France",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0279",
+    "subject": "Louvre Museum",
+    "relation": "landmark_country",
+    "answer": "France",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0280",
+    "subject": "Mont Saint-Michel",
+    "relation": "landmark_country",
+    "answer": "France",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0281",
+    "subject": "Colosseum",
+    "relation": "landmark_country",
+    "answer": "Italy",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0282",
+    "subject": "Leaning Tower of Pisa",
+    "relation": "landmark_country",
+    "answer": "Italy",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0283",
+    "subject": "Trevi Fountain",
+    "relation": "landmark_country",
+    "answer": "Italy",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0284",
+    "subject": "Taj Mahal",
+    "relation": "landmark_country",
+    "answer": "India",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0285",
+    "subject": "Red Fort",
+    "relation": "landmark_country",
+    "answer": "India",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0286",
+    "subject": "Qutub Minar",
+    "relation": "landmark_country",
+    "answer": "India",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0287",
+    "subject": "Great Wall",
+    "relation": "landmark_country",
+    "answer": "China",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0288",
+    "subject": "Forbidden City",
+    "relation": "landmark_country",
+    "answer": "China",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0289",
+    "subject": "Terracotta Army",
+    "relation": "landmark_country",
+    "answer": "China",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0290",
+    "subject": "Machu Picchu",
+    "relation": "landmark_country",
+    "answer": "Peru",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0291",
+    "subject": "Christ the Redeemer",
+    "relation": "landmark_country",
+    "answer": "Brazil",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0292",
+    "subject": "Chichen Itza",
+    "relation": "landmark_country",
+    "answer": "Mexico",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0293",
+    "subject": "Statue of Liberty",
+    "relation": "landmark_country",
+    "answer": "United States",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0294",
+    "subject": "Golden Gate Bridge",
+    "relation": "landmark_country",
+    "answer": "United States",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0295",
+    "subject": "Mount Rushmore",
+    "relation": "landmark_country",
+    "answer": "United States",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0296",
+    "subject": "CN Tower",
+    "relation": "landmark_country",
+    "answer": "Canada",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0297",
+    "subject": "Sydney Opera House",
+    "relation": "landmark_country",
+    "answer": "Australia",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0298",
+    "subject": "Uluru",
+    "relation": "landmark_country",
+    "answer": "Australia",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0299",
+    "subject": "Big Ben",
+    "relation": "landmark_country",
+    "answer": "United Kingdom",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0300",
+    "subject": "Stonehenge",
+    "relation": "landmark_country",
+    "answer": "United Kingdom",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0301",
+    "subject": "Tower of London",
+    "relation": "landmark_country",
+    "answer": "United Kingdom",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0302",
+    "subject": "Acropolis",
+    "relation": "landmark_country",
+    "answer": "Greece",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0303",
+    "subject": "Parthenon",
+    "relation": "landmark_country",
+    "answer": "Greece",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0304",
+    "subject": "Sagrada Familia",
+    "relation": "landmark_country",
+    "answer": "Spain",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0305",
+    "subject": "Alhambra",
+    "relation": "landmark_country",
+    "answer": "Spain",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0306",
+    "subject": "Brandenburg Gate",
+    "relation": "landmark_country",
+    "answer": "Germany",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0307",
+    "subject": "Neuschwanstein Castle",
+    "relation": "landmark_country",
+    "answer": "Germany",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0308",
+    "subject": "Great Pyramid of Giza",
+    "relation": "landmark_country",
+    "answer": "Egypt",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0309",
+    "subject": "Great Sphinx of Giza",
+    "relation": "landmark_country",
+    "answer": "Egypt",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0310",
+    "subject": "Petra",
+    "relation": "landmark_country",
+    "answer": "Jordan",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0311",
+    "subject": "Burj Khalifa",
+    "relation": "landmark_country",
+    "answer": "United Arab Emirates",
+    "aliases": [
+      "UAE"
+    ]
+  },
+  {
+    "fact_id": "landmark_country_0312",
+    "subject": "Hagia Sophia",
+    "relation": "landmark_country",
+    "answer": "Turkey",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0313",
+    "subject": "Angkor Wat",
+    "relation": "landmark_country",
+    "answer": "Cambodia",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0314",
+    "subject": "Mount Fuji",
+    "relation": "landmark_country",
+    "answer": "Japan",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0315",
+    "subject": "Fushimi Inari Shrine",
+    "relation": "landmark_country",
+    "answer": "Japan",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0316",
+    "subject": "Kremlin",
+    "relation": "landmark_country",
+    "answer": "Russia",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0317",
+    "subject": "Saint Basil's Cathedral",
+    "relation": "landmark_country",
+    "answer": "Russia",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0318",
+    "subject": "Table Mountain",
+    "relation": "landmark_country",
+    "answer": "South Africa",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0319",
+    "subject": "Victoria Falls",
+    "relation": "landmark_country",
+    "answer": "Zimbabwe",
+    "aliases": [
+      "Zambia"
+    ]
+  },
+  {
+    "fact_id": "landmark_country_0320",
+    "subject": "Matterhorn",
+    "relation": "landmark_country",
+    "answer": "Switzerland",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0321",
+    "subject": "Acropolis of Rhodes",
+    "relation": "landmark_country",
+    "answer": "Greece",
+    "aliases": []
+  },
+  {
+    "fact_id": "landmark_country_0322",
+    "subject": "Borobudur",
+    "relation": "landmark_country",
+    "answer": "Indonesia",
+    "aliases": []
+  },
+  {
+    "fact_id": "company_hq_0323",
+    "subject": "Apple",
+    "relation": "company_hq",
+    "answer": "United States",
+    "aliases": [
+      "Cupertino",
+      "California"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0324",
+    "subject": "Microsoft",
+    "relation": "company_hq",
+    "answer": "United States",
+    "aliases": [
+      "Redmond",
+      "Washington"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0325",
+    "subject": "Google",
+    "relation": "company_hq",
+    "answer": "United States",
+    "aliases": [
+      "Mountain View",
+      "California"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0326",
+    "subject": "Amazon",
+    "relation": "company_hq",
+    "answer": "United States",
+    "aliases": [
+      "Seattle",
+      "Washington"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0327",
+    "subject": "Nvidia",
+    "relation": "company_hq",
+    "answer": "United States",
+    "aliases": [
+      "Santa Clara",
+      "California"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0328",
+    "subject": "Tesla",
+    "relation": "company_hq",
+    "answer": "United States",
+    "aliases": [
+      "Austin",
+      "Texas"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0329",
+    "subject": "IBM",
+    "relation": "company_hq",
+    "answer": "United States",
+    "aliases": [
+      "Armonk",
+      "New York"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0330",
+    "subject": "Intel",
+    "relation": "company_hq",
+    "answer": "United States",
+    "aliases": [
+      "Santa Clara",
+      "California"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0331",
+    "subject": "Sony",
+    "relation": "company_hq",
+    "answer": "Japan",
+    "aliases": [
+      "Tokyo"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0332",
+    "subject": "Toyota",
+    "relation": "company_hq",
+    "answer": "Japan",
+    "aliases": [
+      "Toyota",
+      "Aichi"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0333",
+    "subject": "Nintendo",
+    "relation": "company_hq",
+    "answer": "Japan",
+    "aliases": [
+      "Kyoto"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0334",
+    "subject": "Honda",
+    "relation": "company_hq",
+    "answer": "Japan",
+    "aliases": [
+      "Tokyo"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0335",
+    "subject": "Panasonic",
+    "relation": "company_hq",
+    "answer": "Japan",
+    "aliases": [
+      "Osaka"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0336",
+    "subject": "Samsung",
+    "relation": "company_hq",
+    "answer": "South Korea",
+    "aliases": [
+      "Suwon",
+      "Seoul"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0337",
+    "subject": "Hyundai",
+    "relation": "company_hq",
+    "answer": "South Korea",
+    "aliases": [
+      "Seoul"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0338",
+    "subject": "LG Electronics",
+    "relation": "company_hq",
+    "answer": "South Korea",
+    "aliases": [
+      "Seoul"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0339",
+    "subject": "Volkswagen",
+    "relation": "company_hq",
+    "answer": "Germany",
+    "aliases": [
+      "Wolfsburg"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0340",
+    "subject": "BMW",
+    "relation": "company_hq",
+    "answer": "Germany",
+    "aliases": [
+      "Munich"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0341",
+    "subject": "Siemens",
+    "relation": "company_hq",
+    "answer": "Germany",
+    "aliases": [
+      "Munich"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0342",
+    "subject": "SAP",
+    "relation": "company_hq",
+    "answer": "Germany",
+    "aliases": [
+      "Walldorf"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0343",
+    "subject": "Bosch",
+    "relation": "company_hq",
+    "answer": "Germany",
+    "aliases": [
+      "Gerlingen",
+      "Stuttgart"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0344",
+    "subject": "Adidas",
+    "relation": "company_hq",
+    "answer": "Germany",
+    "aliases": [
+      "Herzogenaurach"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0345",
+    "subject": "Nokia",
+    "relation": "company_hq",
+    "answer": "Finland",
+    "aliases": [
+      "Espoo"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0346",
+    "subject": "Ericsson",
+    "relation": "company_hq",
+    "answer": "Sweden",
+    "aliases": [
+      "Stockholm"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0347",
+    "subject": "IKEA",
+    "relation": "company_hq",
+    "answer": "Netherlands",
+    "aliases": [
+      "Sweden",
+      "Delft"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0348",
+    "subject": "Spotify",
+    "relation": "company_hq",
+    "answer": "Sweden",
+    "aliases": [
+      "Stockholm"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0349",
+    "subject": "Nestle",
+    "relation": "company_hq",
+    "answer": "Switzerland",
+    "aliases": [
+      "Vevey"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0350",
+    "subject": "Novartis",
+    "relation": "company_hq",
+    "answer": "Switzerland",
+    "aliases": [
+      "Basel"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0351",
+    "subject": "Roche",
+    "relation": "company_hq",
+    "answer": "Switzerland",
+    "aliases": [
+      "Basel"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0352",
+    "subject": "Airbus",
+    "relation": "company_hq",
+    "answer": "Netherlands",
+    "aliases": [
+      "France",
+      "Toulouse",
+      "Leiden"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0353",
+    "subject": "LVMH",
+    "relation": "company_hq",
+    "answer": "France",
+    "aliases": [
+      "Paris"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0354",
+    "subject": "Renault",
+    "relation": "company_hq",
+    "answer": "France",
+    "aliases": [
+      "Boulogne-Billancourt",
+      "Paris"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0355",
+    "subject": "Ferrari",
+    "relation": "company_hq",
+    "answer": "Italy",
+    "aliases": [
+      "Maranello"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0356",
+    "subject": "Alibaba",
+    "relation": "company_hq",
+    "answer": "China",
+    "aliases": [
+      "Hangzhou"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0357",
+    "subject": "Tencent",
+    "relation": "company_hq",
+    "answer": "China",
+    "aliases": [
+      "Shenzhen"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0358",
+    "subject": "Huawei",
+    "relation": "company_hq",
+    "answer": "China",
+    "aliases": [
+      "Shenzhen"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0359",
+    "subject": "ASML",
+    "relation": "company_hq",
+    "answer": "Netherlands",
+    "aliases": [
+      "Veldhoven"
+    ]
+  },
+  {
+    "fact_id": "company_hq_0360",
+    "subject": "Shopify",
+    "relation": "company_hq",
+    "answer": "Canada",
+    "aliases": [
+      "Ottawa"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0361",
+    "subject": "Albert Einstein",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0362",
+    "subject": "Isaac Newton",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0363",
+    "subject": "Marie Curie",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": [
+      "chemistry"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0364",
+    "subject": "Richard Feynman",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0365",
+    "subject": "Niels Bohr",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0366",
+    "subject": "Galileo Galilei",
+    "relation": "scientist_field",
+    "answer": "astronomy",
+    "aliases": [
+      "physics"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0367",
+    "subject": "Johannes Kepler",
+    "relation": "scientist_field",
+    "answer": "astronomy",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0368",
+    "subject": "Edwin Hubble",
+    "relation": "scientist_field",
+    "answer": "astronomy",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0369",
+    "subject": "Carl Sagan",
+    "relation": "scientist_field",
+    "answer": "astronomy",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0370",
+    "subject": "Stephen Hawking",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": [
+      "cosmology"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0371",
+    "subject": "Max Planck",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0372",
+    "subject": "Werner Heisenberg",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0373",
+    "subject": "Erwin Schrodinger",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0374",
+    "subject": "Michael Faraday",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": [
+      "chemistry"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0375",
+    "subject": "James Clerk Maxwell",
+    "relation": "scientist_field",
+    "answer": "physics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0376",
+    "subject": "Charles Darwin",
+    "relation": "scientist_field",
+    "answer": "biology",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0377",
+    "subject": "Gregor Mendel",
+    "relation": "scientist_field",
+    "answer": "genetics",
+    "aliases": [
+      "biology"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0378",
+    "subject": "Rosalind Franklin",
+    "relation": "scientist_field",
+    "answer": "chemistry",
+    "aliases": [
+      "biology"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0379",
+    "subject": "Louis Pasteur",
+    "relation": "scientist_field",
+    "answer": "microbiology",
+    "aliases": [
+      "biology",
+      "chemistry"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0380",
+    "subject": "Alexander Fleming",
+    "relation": "scientist_field",
+    "answer": "microbiology",
+    "aliases": [
+      "medicine",
+      "biology"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0381",
+    "subject": "Jane Goodall",
+    "relation": "scientist_field",
+    "answer": "primatology",
+    "aliases": [
+      "biology"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0382",
+    "subject": "Rachel Carson",
+    "relation": "scientist_field",
+    "answer": "biology",
+    "aliases": [
+      "ecology"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0383",
+    "subject": "Dmitri Mendeleev",
+    "relation": "scientist_field",
+    "answer": "chemistry",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0384",
+    "subject": "Antoine Lavoisier",
+    "relation": "scientist_field",
+    "answer": "chemistry",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0385",
+    "subject": "Linus Pauling",
+    "relation": "scientist_field",
+    "answer": "chemistry",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0386",
+    "subject": "Robert Boyle",
+    "relation": "scientist_field",
+    "answer": "chemistry",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0387",
+    "subject": "Alan Turing",
+    "relation": "scientist_field",
+    "answer": "computer science",
+    "aliases": [
+      "mathematics"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0388",
+    "subject": "Ada Lovelace",
+    "relation": "scientist_field",
+    "answer": "computer science",
+    "aliases": [
+      "mathematics"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0389",
+    "subject": "Grace Hopper",
+    "relation": "scientist_field",
+    "answer": "computer science",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0390",
+    "subject": "John von Neumann",
+    "relation": "scientist_field",
+    "answer": "mathematics",
+    "aliases": [
+      "computer science"
+    ]
+  },
+  {
+    "fact_id": "scientist_field_0391",
+    "subject": "Carl Friedrich Gauss",
+    "relation": "scientist_field",
+    "answer": "mathematics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0392",
+    "subject": "Leonhard Euler",
+    "relation": "scientist_field",
+    "answer": "mathematics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0393",
+    "subject": "Srinivasa Ramanujan",
+    "relation": "scientist_field",
+    "answer": "mathematics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0394",
+    "subject": "Emmy Noether",
+    "relation": "scientist_field",
+    "answer": "mathematics",
+    "aliases": []
+  },
+  {
+    "fact_id": "scientist_field_0395",
+    "subject": "Euclid",
+    "relation": "scientist_field",
+    "answer": "mathematics",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0396",
+    "subject": "Brazil",
+    "relation": "language",
+    "answer": "Portuguese",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0397",
+    "subject": "Mexico",
+    "relation": "language",
+    "answer": "Spanish",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0398",
+    "subject": "Argentina",
+    "relation": "language",
+    "answer": "Spanish",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0399",
+    "subject": "Colombia",
+    "relation": "language",
+    "answer": "Spanish",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0400",
+    "subject": "Spain",
+    "relation": "language",
+    "answer": "Spanish",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0401",
+    "subject": "France",
+    "relation": "language",
+    "answer": "French",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0402",
+    "subject": "Germany",
+    "relation": "language",
+    "answer": "German",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0403",
+    "subject": "Austria",
+    "relation": "language",
+    "answer": "German",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0404",
+    "subject": "Italy",
+    "relation": "language",
+    "answer": "Italian",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0405",
+    "subject": "Portugal",
+    "relation": "language",
+    "answer": "Portuguese",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0406",
+    "subject": "Japan",
+    "relation": "language",
+    "answer": "Japanese",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0407",
+    "subject": "South Korea",
+    "relation": "language",
+    "answer": "Korean",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0408",
+    "subject": "China",
+    "relation": "language",
+    "answer": "Mandarin",
+    "aliases": [
+      "Chinese"
+    ]
+  },
+  {
+    "fact_id": "language_0409",
+    "subject": "Russia",
+    "relation": "language",
+    "answer": "Russian",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0410",
+    "subject": "Poland",
+    "relation": "language",
+    "answer": "Polish",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0411",
+    "subject": "Greece",
+    "relation": "language",
+    "answer": "Greek",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0412",
+    "subject": "Turkey",
+    "relation": "language",
+    "answer": "Turkish",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0413",
+    "subject": "Sweden",
+    "relation": "language",
+    "answer": "Swedish",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0414",
+    "subject": "Norway",
+    "relation": "language",
+    "answer": "Norwegian",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0415",
+    "subject": "Denmark",
+    "relation": "language",
+    "answer": "Danish",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0416",
+    "subject": "Finland",
+    "relation": "language",
+    "answer": "Finnish",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0417",
+    "subject": "Netherlands",
+    "relation": "language",
+    "answer": "Dutch",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0418",
+    "subject": "Hungary",
+    "relation": "language",
+    "answer": "Hungarian",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0419",
+    "subject": "Romania",
+    "relation": "language",
+    "answer": "Romanian",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0420",
+    "subject": "Vietnam",
+    "relation": "language",
+    "answer": "Vietnamese",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0421",
+    "subject": "Thailand",
+    "relation": "language",
+    "answer": "Thai",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0422",
+    "subject": "Indonesia",
+    "relation": "language",
+    "answer": "Indonesian",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0423",
+    "subject": "Iran",
+    "relation": "language",
+    "answer": "Persian",
+    "aliases": [
+      "Farsi"
+    ]
+  },
+  {
+    "fact_id": "language_0424",
+    "subject": "Egypt",
+    "relation": "language",
+    "answer": "Arabic",
+    "aliases": []
+  },
+  {
+    "fact_id": "language_0425",
+    "subject": "Saudi Arabia",
+    "relation": "language",
+    "answer": "Arabic",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0426",
+    "subject": "Japan",
+    "relation": "currency",
+    "answer": "yen",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0427",
+    "subject": "United Kingdom",
+    "relation": "currency",
+    "answer": "pound",
+    "aliases": [
+      "British pound",
+      "sterling"
+    ]
+  },
+  {
+    "fact_id": "currency_0428",
+    "subject": "United States",
+    "relation": "currency",
+    "answer": "dollar",
+    "aliases": [
+      "US dollar"
+    ]
+  },
+  {
+    "fact_id": "currency_0429",
+    "subject": "Switzerland",
+    "relation": "currency",
+    "answer": "franc",
+    "aliases": [
+      "Swiss franc"
+    ]
+  },
+  {
+    "fact_id": "currency_0430",
+    "subject": "India",
+    "relation": "currency",
+    "answer": "rupee",
+    "aliases": [
+      "Indian rupee"
+    ]
+  },
+  {
+    "fact_id": "currency_0431",
+    "subject": "China",
+    "relation": "currency",
+    "answer": "yuan",
+    "aliases": [
+      "renminbi"
+    ]
+  },
+  {
+    "fact_id": "currency_0432",
+    "subject": "Russia",
+    "relation": "currency",
+    "answer": "ruble",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0433",
+    "subject": "South Korea",
+    "relation": "currency",
+    "answer": "won",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0434",
+    "subject": "Mexico",
+    "relation": "currency",
+    "answer": "peso",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0435",
+    "subject": "Brazil",
+    "relation": "currency",
+    "answer": "real",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0436",
+    "subject": "Canada",
+    "relation": "currency",
+    "answer": "dollar",
+    "aliases": [
+      "Canadian dollar"
+    ]
+  },
+  {
+    "fact_id": "currency_0437",
+    "subject": "Australia",
+    "relation": "currency",
+    "answer": "dollar",
+    "aliases": [
+      "Australian dollar"
+    ]
+  },
+  {
+    "fact_id": "currency_0438",
+    "subject": "Sweden",
+    "relation": "currency",
+    "answer": "krona",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0439",
+    "subject": "Norway",
+    "relation": "currency",
+    "answer": "krone",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0440",
+    "subject": "Denmark",
+    "relation": "currency",
+    "answer": "krone",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0441",
+    "subject": "Poland",
+    "relation": "currency",
+    "answer": "zloty",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0442",
+    "subject": "Turkey",
+    "relation": "currency",
+    "answer": "lira",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0443",
+    "subject": "South Africa",
+    "relation": "currency",
+    "answer": "rand",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0444",
+    "subject": "Thailand",
+    "relation": "currency",
+    "answer": "baht",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0445",
+    "subject": "Vietnam",
+    "relation": "currency",
+    "answer": "dong",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0446",
+    "subject": "Indonesia",
+    "relation": "currency",
+    "answer": "rupiah",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0447",
+    "subject": "Saudi Arabia",
+    "relation": "currency",
+    "answer": "riyal",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0448",
+    "subject": "Israel",
+    "relation": "currency",
+    "answer": "shekel",
+    "aliases": []
+  },
+  {
+    "fact_id": "currency_0449",
+    "subject": "Egypt",
+    "relation": "currency",
+    "answer": "pound",
+    "aliases": [
+      "Egyptian pound"
+    ]
+  },
+  {
+    "fact_id": "currency_0450",
+    "subject": "Nigeria",
+    "relation": "currency",
+    "answer": "naira",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0451",
+    "subject": "Johann Sebastian Bach",
+    "relation": "composer_era",
+    "answer": "Baroque",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0452",
+    "subject": "Antonio Vivaldi",
+    "relation": "composer_era",
+    "answer": "Baroque",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0453",
+    "subject": "George Frideric Handel",
+    "relation": "composer_era",
+    "answer": "Baroque",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0454",
+    "subject": "Wolfgang Amadeus Mozart",
+    "relation": "composer_era",
+    "answer": "Classical",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0455",
+    "subject": "Joseph Haydn",
+    "relation": "composer_era",
+    "answer": "Classical",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0456",
+    "subject": "Ludwig van Beethoven",
+    "relation": "composer_era",
+    "answer": "Classical",
+    "aliases": [
+      "Romantic"
+    ]
+  },
+  {
+    "fact_id": "composer_era_0457",
+    "subject": "Frederic Chopin",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0458",
+    "subject": "Franz Schubert",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0459",
+    "subject": "Johannes Brahms",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0460",
+    "subject": "Pyotr Ilyich Tchaikovsky",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0461",
+    "subject": "Richard Wagner",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0462",
+    "subject": "Giuseppe Verdi",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0463",
+    "subject": "Franz Liszt",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0464",
+    "subject": "Robert Schumann",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0465",
+    "subject": "Felix Mendelssohn",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0466",
+    "subject": "Gustav Mahler",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "composer_era_0467",
+    "subject": "Claude Debussy",
+    "relation": "composer_era",
+    "answer": "Impressionist",
+    "aliases": [
+      "Impressionism",
+      "Modern"
+    ]
+  },
+  {
+    "fact_id": "composer_era_0468",
+    "subject": "Maurice Ravel",
+    "relation": "composer_era",
+    "answer": "Impressionist",
+    "aliases": [
+      "Impressionism",
+      "Modern"
+    ]
+  },
+  {
+    "fact_id": "composer_era_0469",
+    "subject": "Igor Stravinsky",
+    "relation": "composer_era",
+    "answer": "Modern",
+    "aliases": [
+      "20th-century"
+    ]
+  },
+  {
+    "fact_id": "composer_era_0470",
+    "subject": "Sergei Rachmaninoff",
+    "relation": "composer_era",
+    "answer": "Romantic",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0471",
+    "subject": "the telephone",
+    "relation": "inventor",
+    "answer": "Alexander Graham Bell",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0472",
+    "subject": "the light bulb",
+    "relation": "inventor",
+    "answer": "Thomas Edison",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0473",
+    "subject": "the phonograph",
+    "relation": "inventor",
+    "answer": "Thomas Edison",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0474",
+    "subject": "the World Wide Web",
+    "relation": "inventor",
+    "answer": "Tim Berners-Lee",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0475",
+    "subject": "the printing press",
+    "relation": "inventor",
+    "answer": "Johannes Gutenberg",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0476",
+    "subject": "penicillin",
+    "relation": "inventor",
+    "answer": "Alexander Fleming",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0477",
+    "subject": "the airplane",
+    "relation": "inventor",
+    "answer": "Wright brothers",
+    "aliases": [
+      "Orville Wright",
+      "Wilbur Wright"
+    ]
+  },
+  {
+    "fact_id": "inventor_0478",
+    "subject": "the steam engine",
+    "relation": "inventor",
+    "answer": "James Watt",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0479",
+    "subject": "dynamite",
+    "relation": "inventor",
+    "answer": "Alfred Nobel",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0480",
+    "subject": "the polio vaccine",
+    "relation": "inventor",
+    "answer": "Jonas Salk",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0481",
+    "subject": "radio",
+    "relation": "inventor",
+    "answer": "Guglielmo Marconi",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0482",
+    "subject": "alternating current",
+    "relation": "inventor",
+    "answer": "Nikola Tesla",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0483",
+    "subject": "the cotton gin",
+    "relation": "inventor",
+    "answer": "Eli Whitney",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0484",
+    "subject": "Morse code",
+    "relation": "inventor",
+    "answer": "Samuel Morse",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0485",
+    "subject": "the microscope",
+    "relation": "inventor",
+    "answer": "Antonie van Leeuwenhoek",
+    "aliases": [
+      "Zacharias Janssen"
+    ]
+  },
+  {
+    "fact_id": "inventor_0486",
+    "subject": "the telescope",
+    "relation": "inventor",
+    "answer": "Hans Lippershey",
+    "aliases": [
+      "Galileo"
+    ]
+  },
+  {
+    "fact_id": "inventor_0487",
+    "subject": "the smallpox vaccine",
+    "relation": "inventor",
+    "answer": "Edward Jenner",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0488",
+    "subject": "the diesel engine",
+    "relation": "inventor",
+    "answer": "Rudolf Diesel",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0489",
+    "subject": "the lightning rod",
+    "relation": "inventor",
+    "answer": "Benjamin Franklin",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0490",
+    "subject": "the sewing machine",
+    "relation": "inventor",
+    "answer": "Elias Howe",
+    "aliases": [
+      "Isaac Singer"
+    ]
+  },
+  {
+    "fact_id": "inventor_0491",
+    "subject": "the transistor",
+    "relation": "inventor",
+    "answer": "John Bardeen",
+    "aliases": [
+      "William Shockley",
+      "Walter Brattain",
+      "Bell Labs"
+    ]
+  },
+  {
+    "fact_id": "inventor_0492",
+    "subject": "Linux",
+    "relation": "inventor",
+    "answer": "Linus Torvalds",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0493",
+    "subject": "Python",
+    "relation": "inventor",
+    "answer": "Guido van Rossum",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0494",
+    "subject": "JavaScript",
+    "relation": "inventor",
+    "answer": "Brendan Eich",
+    "aliases": []
+  },
+  {
+    "fact_id": "inventor_0495",
+    "subject": "C++",
+    "relation": "inventor",
+    "answer": "Bjarne Stroustrup",
+    "aliases": []
+  }
+]
